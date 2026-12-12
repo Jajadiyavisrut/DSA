@@ -6,6 +6,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Jajadiyavisrut/DSA/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Jajadiyavisrut/DSA/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/Jajadiyavisrut/DSA/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0365-water-and-jug-problem](https://github.com/Jajadiyavisrut/DSA/tree/master/0365-water-and-jug-problem) |
@@ -66,6 +67,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jajadiyavisrut/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/Jajadiyavisrut/DSA/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Jajadiyavisrut/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jajadiyavisrut/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -179,4 +181,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Jajadiyavisrut/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
