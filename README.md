@@ -9,6 +9,7 @@
 | [0263-ugly-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0365-water-and-jug-problem](https://github.com/Jajadiyavisrut/DSA/tree/master/0365-water-and-jug-problem) |
+| [0507-perfect-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0507-perfect-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jajadiyavisrut/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Jajadiyavisrut/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
