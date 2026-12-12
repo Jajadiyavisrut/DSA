@@ -26,6 +26,7 @@
 | [0048-rotate-image](https://github.com/Jajadiyavisrut/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Jajadiyavisrut/DSA/tree/master/0078-subsets) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Jajadiyavisrut/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0137-single-number-ii](https://github.com/Jajadiyavisrut/DSA/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jajadiyavisrut/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -65,6 +66,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Jajadiyavisrut/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Jajadiyavisrut/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jajadiyavisrut/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
