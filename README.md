@@ -11,6 +11,7 @@
 | [0365-water-and-jug-problem](https://github.com/Jajadiyavisrut/DSA/tree/master/0365-water-and-jug-problem) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jajadiyavisrut/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Jajadiyavisrut/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 | [0735-asteroid-collision](https://github.com/Jajadiyavisrut/DSA/tree/master/0735-asteroid-collision) |
 | [0905-sort-array-by-parity](https://github.com/Jajadiyavisrut/DSA/tree/master/0905-sort-array-by-parity) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Jajadiyavisrut/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -53,6 +55,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0414-third-maximum-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/Jajadiyavisrut/DSA/tree/master/0905-sort-array-by-parity) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -162,6 +165,7 @@
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/Jajadiyavisrut/DSA/tree/master/0605-can-place-flowers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quickselect
 |  |
 | ------- |
