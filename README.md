@@ -34,6 +34,7 @@
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0414-third-maximum-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0414-third-maximum-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Jajadiyavisrut/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Jajadiyavisrut/DSA/tree/master/0605-can-place-flowers) |
 | [0735-asteroid-collision](https://github.com/Jajadiyavisrut/DSA/tree/master/0735-asteroid-collision) |
@@ -66,6 +67,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
