@@ -36,6 +36,7 @@
 | [0260-single-number-iii](https://github.com/Jajadiyavisrut/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0414-third-maximum-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Jajadiyavisrut/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -75,6 +76,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Jajadiyavisrut/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jajadiyavisrut/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Jajadiyavisrut/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Jajadiyavisrut/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -149,6 +151,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Jajadiyavisrut/DSA/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Jajadiyavisrut/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Backtracking
 |  |
@@ -172,6 +175,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Jajadiyavisrut/DSA/tree/master/0042-trapping-rain-water) |
+| [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -179,6 +183,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/Jajadiyavisrut/DSA/tree/master/0605-can-place-flowers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quickselect
