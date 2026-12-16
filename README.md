@@ -133,6 +133,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Jajadiyavisrut/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jajadiyavisrut/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Jajadiyavisrut/DSA/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
@@ -175,6 +176,7 @@
 | [0042-trapping-rain-water](https://github.com/Jajadiyavisrut/DSA/tree/master/0042-trapping-rain-water) |
 | [0735-asteroid-collision](https://github.com/Jajadiyavisrut/DSA/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -202,4 +204,5 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
