@@ -131,6 +131,7 @@
 | [0125-valid-palindrome](https://github.com/Jajadiyavisrut/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Jajadiyavisrut/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Jajadiyavisrut/DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jajadiyavisrut/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Jajadiyavisrut/DSA/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
@@ -173,6 +174,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Jajadiyavisrut/DSA/tree/master/0042-trapping-rain-water) |
 | [0735-asteroid-collision](https://github.com/Jajadiyavisrut/DSA/tree/master/0735-asteroid-collision) |
+| [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -196,4 +198,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Jajadiyavisrut/DSA/tree/master/0069-sqrtx) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
