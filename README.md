@@ -131,6 +131,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jajadiyavisrut/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0008-string-to-integer-atoi](https://github.com/Jajadiyavisrut/DSA/tree/master/0008-string-to-integer-atoi) |
+| [0022-generate-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Jajadiyavisrut/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Jajadiyavisrut/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Jajadiyavisrut/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -164,6 +165,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/Jajadiyavisrut/DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Jajadiyavisrut/DSA/tree/master/0078-subsets) |
 ## Euclidean Algorithm
@@ -184,6 +186,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Jajadiyavisrut/DSA/tree/master/0042-trapping-rain-water) |
 | [0410-split-array-largest-sum](https://github.com/Jajadiyavisrut/DSA/tree/master/0410-split-array-largest-sum) |
 ## Monotonic Stack
@@ -207,6 +210,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Jajadiyavisrut/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Counting
