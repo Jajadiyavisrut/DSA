@@ -6,6 +6,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/Jajadiyavisrut/DSA/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/Jajadiyavisrut/DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Jajadiyavisrut/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Jajadiyavisrut/DSA/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0268-missing-number) |
@@ -212,4 +213,8 @@
 |  |
 | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Jajadiyavisrut/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Jajadiyavisrut/DSA/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
