@@ -13,6 +13,7 @@
 | [0365-water-and-jug-problem](https://github.com/Jajadiyavisrut/DSA/tree/master/0365-water-and-jug-problem) |
 | [0507-perfect-number](https://github.com/Jajadiyavisrut/DSA/tree/master/0507-perfect-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jajadiyavisrut/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1922-count-good-numbers](https://github.com/Jajadiyavisrut/DSA/tree/master/1922-count-good-numbers) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Jajadiyavisrut/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jajadiyavisrut/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
@@ -221,4 +222,5 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Jajadiyavisrut/DSA/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/Jajadiyavisrut/DSA/tree/master/1922-count-good-numbers) |
 <!---LeetCode Topics End-->
